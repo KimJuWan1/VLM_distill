@@ -1,0 +1,58 @@
+{
+  "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "model_size": "3b",
+  "epochs": 5,
+  "lr": 0.0002,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "lora_config": {
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05
+  },
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "best_val_loss": 0.2505624104609213,
+  "train_log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6360306803586094,
+      "val_loss": 0.4056211584020497,
+      "elapsed_s": 281.21828413009644
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.37622656119319364,
+      "val_loss": 0.33645891858173943,
+      "elapsed_s": 278.23345398902893
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2700848957839688,
+      "val_loss": 0.2505624104609213,
+      "elapsed_s": 284.6488411426544
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1599915044335787,
+      "val_loss": 0.3253458441184016,
+      "elapsed_s": 284.98411226272583
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.14079571122905085,
+      "val_loss": 0.27943222642884724,
+      "elapsed_s": 286.1328008174896
+    }
+  ],
+  "labels": [
+    "\uc0ac\ub78c",
+    "\ucc28\ub2e8\ubd09",
+    "\ubcbd",
+    "\uae30\ud0c0\uc7a5\uc560\ubb3c"
+  ]
+}
